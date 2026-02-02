@@ -1,0 +1,35 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "os:duolingo_muscle",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/duolingo_muscle"
+			},
+			"geometry": {
+				"default": "geometry.duolingo_muscle"
+			},
+			"animations": {
+				"idle": "animation.duolingo_muscle.idle",
+				"walk": "animation.duolingo_muscle.walk",
+				"attack": "animation.duolingo_muscle.punch",
+				"controller": "controller.animation.duolingo_muscle"
+			},
+			"render_controllers": [
+				"controller.render.duolingo_muscle"
+			],
+			"spawn_egg": {
+				"base_color": "#000000",
+				"overlay_color": "#FFFFFF"
+			},
+			"scripts": {
+				"animate": [
+					"controller"
+				]
+			}
+		}
+	}
+}

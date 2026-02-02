@@ -1,0 +1,410 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "os:duolingo_muscle",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false,
+			"properties": {
+				"os:movement": {
+					"type": "bool",
+					"default": 1,
+					"range": [
+						1
+					]
+				}
+			}
+		},
+		"component_groups": {
+			"os:mecha_melee": {
+				"minecraft:behavior.nearest_attackable_target": {
+					"priority": 2,
+					"entity_types": [
+						{
+							"filters": {
+								"all_of": [
+									{
+										"any_of": [
+											{
+												"subject": "other",
+												"test": "is_family",
+												"value": "player",
+												"operator": "=="
+											}
+										]
+									},
+									{
+										"none_of": [
+											{
+												"subject": "other",
+												"test": "is_family",
+												"value": "chad",
+												"operator": "=="
+											}
+										]
+									}
+								]
+							},
+							"max_dist": 6000,
+							"must_see": false,
+							"must_see_forget_duration": 6000,
+							"within_default": 6000
+						}
+					],
+					"must_see": false,
+					"must_reach": false,
+					"within_radius": 6000,
+					"target_search_height": 6000,
+					"attack_interval": 1
+				},
+				"minecraft:behavior.melee_attack": {
+					"priority": 1,
+					"track_target": true,
+					"reach_multiplier": 2,
+					"require_complete_path": false
+				},
+				"minecraft:attack": {
+					"damage": 1
+				},
+				"minecraft:underwater_movement": {
+					"value": 1
+				},
+				"minecraft:lava_movement": {
+					"value": 1
+				}
+			}
+		},
+		"components": {
+			"minecraft:behavior.hurt_by_target": {
+				"priority": 5
+			},
+			"minecraft:knockback_resistance": {
+				"value": 100
+			},
+			"minecraft:boss": {
+				"name": "§b§lGiga Duolingo§r",
+				"should_darken_sky": true,
+				"hud_range": 125
+			},
+			"minecraft:damage_sensor": {
+				"triggers": [
+					{
+						"cause": "fall",
+						"deals_damage": false
+					},
+					{
+						"cause": "fire",
+						"deals_damage": false
+					},
+					{
+						"cause": "lightning",
+						"deals_damage": false
+					},
+					{
+						"cause": "anvil",
+						"deals_damage": false
+					},
+					{
+						"cause": "falling_block",
+						"deals_damage": false
+					},
+					{
+						"cause": "magic",
+						"deals_damage": false
+					},
+					{
+						"cause": "sonic_boom",
+						"deals_damage": false
+					},
+					{
+						"cause": "entity_explosion",
+						"deals_damage": false
+					},
+					{
+						"cause": "block_explosion",
+						"deals_damage": false
+					},
+					{
+						"cause": "void",
+						"deals_damage": false,
+						"on_damage": {
+							"event": "os:in_void"
+						}
+					},
+					{
+						"cause": "suffocation",
+						"deals_damage": false,
+						"on_damage": {
+							"event": "os:in_void"
+						}
+					},
+					{
+						"cause": "entity_attack",
+						"on_damage": {
+							"filters": [
+								{
+									"none_of": [
+										{
+											"subject": "other",
+											"test": "is_family",
+											"value": "player",
+											"operator": "=="
+										}
+									]
+								}
+							],
+							"event": "os:attacked_by_mob"
+						},
+						"deals_damage": true
+					},
+					{
+						"on_damage": {
+							"filters": [
+								{
+									"any_of": [
+										{
+											"subject": "damager",
+											"test": "is_family",
+											"value": "duolingo",
+											"operator": "=="
+										},
+										{
+											"subject": "damager",
+											"test": "is_family",
+											"value": "white_dot",
+											"operator": "=="
+										}
+									]
+								}
+							]
+						},
+						"cause": "all",
+						"deals_damage": false
+					}
+				]
+			},
+			"minecraft:nameable": {
+				"allow_name_tag_renaming": true,
+				"always_show": false
+			},
+			"minecraft:collision_box": {
+				"width": 2,
+				"height": 5
+			},
+			"minecraft:break_blocks": {
+				"breakable_blocks": [
+					"minecraft:azalea_leaves",
+					"minecraft:azalea_leaves_flowered",
+					"minecraft:acacia_leaves",
+					"minecraft:acacia_log",
+					"minecraft:acacia_planks",
+					"minecraft:bedrock",
+					"minecraft:birch_leaves",
+					"minecraft:birch_log",
+					"minecraft:birch_planks",
+					"minecraft:brown_mushroom_block",
+					"minecraft:cherry_leaves",
+					"minecraft:cherry_log",
+					"minecraft:cherry_planks",
+					"minecraft:crimson_planks",
+					"minecraft:crimson_stem",
+					"minecraft:dark_oak_leaves",
+					"minecraft:dark_oak_log",
+					"minecraft:dark_oak_planks",
+					"minecraft:jungle_leaves",
+					"minecraft:jungle_log",
+					"minecraft:jungle_planks",
+					"minecraft:mangrove_leaves",
+					"minecraft:mangrove_log",
+					"minecraft:mangrove_planks",
+					"minecraft:nether_wart_block",
+					"minecraft:oak_leaves",
+					"minecraft:oak_log",
+					"minecraft:oak_planks",
+					"minecraft:obsidian",
+					"minecraft:red_mushroom_block",
+					"minecraft:spruce_leaves",
+					"minecraft:spruce_log",
+					"minecraft:spruce_planks",
+					"minecraft:warped_planks",
+					"minecraft:warped_stem",
+					"minecraft:warped_wart_block"
+				]
+			},
+			"minecraft:tick_world": {
+				"radius": 3
+			},
+			"minecraft:behavior.float": {
+				"priority": 0
+			},
+			"minecraft:behavior.move_towards_target": {
+				"priority": 3,
+				"speed_multiplier": 1,
+				"within_radius": 6000
+			},
+			"os:fast_movement": {
+				"minecraft:underwater_movement": {
+					"value": 1
+				},
+				"minecraft:jump.static": {},
+				"minecraft:movement": {
+					"value": 0.5
+				},
+				"minecraft:navigation.climb": {
+					"avoid_portals": true,
+					"can_walk_in_lava": true,
+					"avoid_damage_blocks": false,
+					"can_path_over_water": true,
+					"can_open_doors": true,
+					"can_open_iron_doors": true
+				},
+				"minecraft:movement.basic": {},
+				"minecraft:variant": {
+					"value": 1
+				}
+			},
+			"minecraft:variable_max_auto_step": {
+				"jump_prevented_value": 300,
+				"base_value": 300,
+				"controlled_value": 300
+			},
+			"minecraft:behavior.random_look_around": {
+				"priority": 6
+			},
+			"minecraft:behavior.random_stroll": {
+				"priority": 4
+			},
+			"minecraft:movement.basic": {},
+			"minecraft:navigation.climb": {
+				"can_walk": true,
+				"avoid_damage_blocks": true,
+				"can_walk_in_lava": true,
+				"can_path_over_water": true,
+				"can_open_doors": true,
+				"can_open_iron_doors": true,
+				"avoid_portals": true
+			},
+			"minecraft:movement": {
+				"value": 0.5
+			},
+			"minecraft:physics": {
+				"has_collision": true,
+				"has_gravity": true
+			},
+			"minecraft:health": {
+				"value": 10000,
+				"max": 100000
+			},
+			"minecraft:type_family": {
+				"family": [
+					"chad",
+					"boss",
+					"mob",
+					"duolingo"
+				]
+			},
+			"minecraft:environment_sensor": {
+				"triggers": [
+					{
+						"filters": [
+							{
+								"all_of": [
+									{
+										"none_of": [
+											{
+												"subject": "self",
+												"test": "has_mob_effect",
+												"value": "regeneration",
+												"operator": "=="
+											}
+										]
+									},
+									{
+										"subject": "self",
+										"test": "is_family",
+										"value": "chad",
+										"operator": "=="
+									}
+								]
+							}
+						],
+						"event": "os:health_regen"
+					}
+				]
+			}
+		},
+		"events": {
+			"os:health_regen": {
+				"sequence": [
+					{
+						"queue_command": {
+							"command": [
+								"effect @s regeneration 99999 3 true"
+							]
+						},
+						"filters": {
+							"none_of": [
+								{
+									"subject": "self",
+									"test": "has_mob_effect",
+									"value": "regeneration",
+									"operator": "=="
+								}
+							]
+						}
+					}
+				]
+			},
+			"os:fast_movement": {
+				"sequence": [
+					{
+						"set_property": {
+							"os:movement": 1
+						},
+						"filters": {
+							"subject": "self",
+							"test": "int_property",
+							"value": 0,
+							"operator": "=="
+						}
+					}
+				]
+			},
+			"minecraft:entity_spawned": {
+				"sequence": [
+					{
+						"queue_command": {
+							"command": [
+								"playsound giga_steve_spawn @a[r=50] ~ ~ ~ 1 2 1",
+								"title @a title §b§lGiga §aDuolingo§f",
+								"title @a subtitle §6is here!§f"
+							]
+						}
+					},
+					{
+						"add": {
+							"component_groups": [
+								"os:mecha_melee"
+							]
+						}
+					}
+				]
+			},
+			"os:in_void": {
+				"queue_command": {
+					"command": [
+						"execute as @s at @s run execute as @p at @s run spreadplayers ~ ~ 15 20 @e[type=os:mecha_giga_steve,c=1]"
+					]
+				}
+			},
+			"os:attacked_by_mob": {
+				"queue_command": {
+					"command": [
+						"damage @e[type=!player,type=!item,family=!inanimate,type=!villager] 75 entity_attack entity @s"
+					]
+				}
+			}
+		}
+	}
+}

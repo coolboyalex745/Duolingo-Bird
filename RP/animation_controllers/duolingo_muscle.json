@@ -1,0 +1,46 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.duolingo_muscle": {
+			"initial_state": "idle",
+			"states": {
+				"idle": {
+					"animations": [
+						"idle"
+					],
+					"transitions": [
+						{
+							"walk": "query.ground_speed>0&&variable.attack_time==0"
+						},
+						{
+							"attack": "variable.attack_time>0"
+						}
+					]
+				},
+				"walk": {
+					"animations": [
+						"walk"
+					],
+					"transitions": [
+						{
+							"idle": "query.ground_speed==0&&variable.attack_time==0"
+						},
+						{
+							"attack": "variable.attack_time>0"
+						}
+					]
+				},
+				"attack": {
+					"animations": [
+						"attack"
+					],
+					"transitions": [
+						{
+							"idle": "query.all_animations_finished&&variable.attack_time==0"
+						}
+					]
+				}
+			}
+		}
+	}
+}

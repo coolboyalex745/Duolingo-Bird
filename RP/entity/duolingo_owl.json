@@ -1,0 +1,35 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "os:duolingo_owl",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/duolingo"
+			},
+			"geometry": {
+				"default": "geometry.duolingo_owl"
+			},
+			"animations": {
+				"idle": "animation.duolingo.idle",
+				"walk": "animation.duolingo.run",
+				"attack": "animation.duolingo.gun",
+				"controller": "controller.animation.duolingo"
+			},
+			"render_controllers": [
+				"controller.render.duolingo_owl"
+			],
+			"spawn_egg": {
+				"base_color": "#000000",
+				"overlay_color": "#FFFFFF"
+			},
+			"scripts": {
+				"animate": [
+					"controller"
+				]
+			}
+		}
+	}
+}
