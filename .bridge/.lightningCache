@@ -1,64 +1,88 @@
 $formatVersion: 1
 #manifest
-projects/Duolingo Bird/BP/manifest.json|1770028084
 #unknown
-projects/Duolingo Bird/BP/pack_icon.png|1770028083
-projects/Duolingo Bird/RP/pack_icon.png|1770028084
 #functionTick
-projects/Duolingo Bird/BP/functions/tick.json|1770028083
 #gameTest
-projects/Duolingo Bird/BP/scripts/duolingo.js|1770028083
-projects/Duolingo Bird/BP/scripts/main.js|1770028083
-projects/Duolingo Bird/BP/scripts/entity_behavior.js|1770028083
 #lootTable
-projects/Duolingo Bird/BP/loot_tables/empty.json|1770028083
 #entity
-projects/Duolingo Bird/BP/entities/duolingo_owl.json|1770028083|{"identifier":["os:duolingo_owl"],"event":[],"componentGroup":[],"family":["mob","animal","duolingo"]}
-projects/Duolingo Bird/BP/entities/duolingo_muscle.json|1770028083|{"identifier":["os:duolingo_muscle"],"event":["os:health_regen","os:fast_movement","minecraft:entity_spawned","os:in_void","os:attacked_by_mob"],"eventReference":["os:in_void","os:attacked_by_mob","os:health_regen"],"componentGroup":["os:mecha_melee"],"family":["chad","boss","mob","duolingo"],"property":["os:movement"]}
-projects/Duolingo Bird/BP/entities/white_dot.json|1770028083|{"identifier":["os:white_dot"],"event":[],"componentGroup":[]}
 #splashes
-projects/Duolingo Bird/RP/splashes.json|1770028084
 #biomesClient
-projects/Duolingo Bird/RP/biomes_client.json|1770028084
 #clientBlock
-projects/Duolingo Bird/RP/blocks.json|1770028084|{"identifier":[]}
 #sound
-projects/Duolingo Bird/RP/sounds/os_gunfire.ogg|1770028084
 #clientSound
-projects/Duolingo Bird/RP/sounds.json|1770028084
 #clientManifest
-projects/Duolingo Bird/RP/manifest.json|1770028084|{"uuid":["63c0668e-e98e-4a40-b394-86dc78a71db2"]}
 #langDef
-projects/Duolingo Bird/RP/texts/languages.json|1770028084
 #clientAnimation
-projects/Duolingo Bird/RP/animations/duolingo.animation.json|1770028084|{"identifier":["animation.duolingo.idle","animation.duolingo.run","animation.duolingo.gun"]}
-projects/Duolingo Bird/RP/animations/duolingo_muscle.animation.json|1770028084|{"identifier":["animation.duolingo_muscle.idle","animation.duolingo_muscle.punch","animation.duolingo_muscle.walk"]}
 #soundDefinition
-projects/Duolingo Bird/RP/sounds/sound_definitions.json|1770028084|{"identifier":["os:gunfire"]}
 #texture
-projects/Duolingo Bird/RP/textures/entity/duolingo.png|1770028084
-projects/Duolingo Bird/RP/textures/entity/duolingo_muscle.png|1770028084
-projects/Duolingo Bird/RP/textures/entity/white_dot.png|1770028084
 #flipbookTexture
-projects/Duolingo Bird/RP/textures/flipbook_textures.json|1770028084
 #itemTexture
-projects/Duolingo Bird/RP/textures/item_texture.json|1770028084|{"texture":[]}
 #terrainTexture
-projects/Duolingo Bird/RP/textures/terrain_texture.json|1770028084|{"texture":[]}
 #clientLang
-projects/Duolingo Bird/RP/texts/en_US.lang|1770028084|{"actionText":[]}
 #renderController
-projects/Duolingo Bird/RP/render_controllers/duolingo_owl.json|1770028084|{"identifier":["controller.render.duolingo_owl"]}
-projects/Duolingo Bird/RP/render_controllers/duolingo_muscle.json|1770028084|{"identifier":["controller.render.duolingo_muscle"]}
-projects/Duolingo Bird/RP/render_controllers/white_dot.json|1770028084|{"identifier":["controller.render.white_dot"]}
 #clientAnimationController
-projects/Duolingo Bird/RP/animation_controllers/duolingo_muscle.json|1770028084|{"identifier":["controller.animation.duolingo_muscle"],"state":["idle","walk","attack"],"animationReference":["idle","walk","attack"]}
-projects/Duolingo Bird/RP/animation_controllers/duolingo.json|1770028084|{"identifier":["controller.animation.duolingo"],"state":["idle","run","gun"],"animationReference":["idle","walk","attack"]}
 #geometry
-projects/Duolingo Bird/RP/models/entity/duolingo_owl.geo.json|1770028084|{"identifier":["geometry.duolingo_owl"],"bone":["main","head","beak","ears","wings","leftWing","gun","root_item","handle","frame","barrel","hammer","slide","rightWing","feet","leftFoot","rightFoot"]}
-projects/Duolingo Bird/RP/models/entity/duolingo_muscle.geo.json|1770028084|{"identifier":["geometry.duolingo_muscle"],"bone":["Model","RightLeg","rightleg2","LeftLeg","leftleg2","LeftArm","leftarm2","RightArm","rightarm2","rightitem","Body","right_peck","left_peck","main","head","beak","ears"]}
-projects/Duolingo Bird/RP/models/entity/white_dot.json|1770028084|{"identifier":["geometry.white_dot"],"bone":["bone"]}
 #clientEntity
-projects/Duolingo Bird/RP/entity/white_dot.json|1770028084|{"identifier":["os:white_dot"],"textureReference":["default"],"materialReference":["default"],"geometryReference":["default"],"materialIdentifier":["entity_alphatest"],"geometryIdentifier":["geometry.white_dot"],"renderControllerIdentifier":["controller.render.white_dot"],"texturePath":["projects/Duolingo Bird/RP/textures/entity/white_dot.png"]}
-projects/Duolingo Bird/RP/entity/duolingo_owl.json|1770028084|{"identifier":["os:duolingo_owl"],"animationReference":["idle","walk","attack","controller"],"textureReference":["default"],"materialReference":["default"],"geometryReference":["default"],"animationIdentifier":["animation.duolingo.idle","animation.duolingo.run","animation.duolingo.gun","controller.animation.duolingo"],"materialIdentifier":["entity_alphatest"],"geometryIdentifier":["geometry.duolingo_owl"],"renderControllerIdentifier":["controller.render.duolingo_owl"],"texturePath":["projects/Duolingo Bird/RP/textures/entity/duolingo.png"]}
-projects/Duolingo Bird/RP/entity/duolingo_muscle.json|1770028084|{"identifier":["os:duolingo_muscle"],"animationReference":["idle","walk","attack","controller"],"textureReference":["default"],"materialReference":["default"],"geometryReference":["default"],"animationIdentifier":["animation.duolingo_muscle.idle","animation.duolingo_muscle.walk","animation.duolingo_muscle.punch","controller.animation.duolingo_muscle"],"materialIdentifier":["entity_alphatest"],"geometryIdentifier":["geometry.duolingo_muscle"],"renderControllerIdentifier":["controller.render.duolingo_muscle"],"texturePath":["projects/Duolingo Bird/RP/textures/entity/duolingo_muscle.png"]}
+#manifest
+projects/Duolingo-Bird/BP/manifest.json|1770028253573
+#unknown
+projects/Duolingo-Bird/BP/pack_icon.png|1770028215
+projects/Duolingo-Bird/RP/pack_icon.png|1770028215
+#functionTick
+projects/Duolingo-Bird/BP/functions/tick.json|1770028215
+#gameTest
+projects/Duolingo-Bird/BP/scripts/duolingo.js|1770028215
+projects/Duolingo-Bird/BP/scripts/entity_behavior.js|1770028215
+projects/Duolingo-Bird/BP/scripts/main.js|1770028215
+#entity
+projects/Duolingo-Bird/BP/entities/white_dot.json|1770028215|{"identifier":["os:white_dot"],"event":[],"componentGroup":[]}
+projects/Duolingo-Bird/BP/entities/duolingo_owl.json|1770028215|{"identifier":["os:duolingo_owl"],"event":[],"componentGroup":[],"family":["mob","animal","duolingo"]}
+projects/Duolingo-Bird/BP/entities/duolingo_muscle.json|1770028215|{"identifier":["os:duolingo_muscle"],"event":["os:health_regen","os:fast_movement","minecraft:entity_spawned","os:in_void","os:attacked_by_mob"],"eventReference":["os:in_void","os:attacked_by_mob","os:health_regen"],"componentGroup":["os:mecha_melee"],"family":["chad","boss","mob","duolingo"],"property":["os:movement"]}
+#lootTable
+projects/Duolingo-Bird/BP/loot_tables/empty.json|1770028215
+#splashes
+projects/Duolingo-Bird/RP/splashes.json|1770028215
+#biomesClient
+projects/Duolingo-Bird/RP/biomes_client.json|1770028215
+#clientBlock
+projects/Duolingo-Bird/RP/blocks.json|1770028215|{"identifier":[]}
+#clientSound
+projects/Duolingo-Bird/RP/sounds.json|1770028215
+#clientManifest
+projects/Duolingo-Bird/RP/manifest.json|1770028259|{"uuid":["63c0668e-e98e-4a40-b394-86dc78a71db2"]}
+#sound
+projects/Duolingo-Bird/RP/sounds/os_gunfire.ogg|1770028215
+#langDef
+projects/Duolingo-Bird/RP/texts/languages.json|1770028215
+#texture
+projects/Duolingo-Bird/RP/textures/entity/duolingo_muscle.png|1770028215
+projects/Duolingo-Bird/RP/textures/entity/duolingo.png|1770028215
+projects/Duolingo-Bird/RP/textures/entity/white_dot.png|1770028215
+#clientAnimationController
+projects/Duolingo-Bird/RP/animation_controllers/duolingo.json|1770028215|{"identifier":["controller.animation.duolingo"],"state":["idle","run","gun"],"animationReference":["idle","walk","attack"]}
+projects/Duolingo-Bird/RP/animation_controllers/duolingo_muscle.json|1770028215|{"identifier":["controller.animation.duolingo_muscle"],"state":["idle","walk","attack"],"animationReference":["idle","walk","attack"]}
+#flipbookTexture
+projects/Duolingo-Bird/RP/textures/flipbook_textures.json|1770028215
+#renderController
+projects/Duolingo-Bird/RP/render_controllers/duolingo_muscle.json|1770028215|{"identifier":["controller.render.duolingo_muscle"]}
+projects/Duolingo-Bird/RP/render_controllers/white_dot.json|1770028215|{"identifier":["controller.render.white_dot"]}
+projects/Duolingo-Bird/RP/render_controllers/duolingo_owl.json|1770028215|{"identifier":["controller.render.duolingo_owl"]}
+#terrainTexture
+projects/Duolingo-Bird/RP/textures/terrain_texture.json|1770028215|{"texture":[]}
+#clientAnimation
+projects/Duolingo-Bird/RP/animations/duolingo.animation.json|1770028215|{"identifier":["animation.duolingo.idle","animation.duolingo.run","animation.duolingo.gun"]}
+projects/Duolingo-Bird/RP/animations/duolingo_muscle.animation.json|1770028215|{"identifier":["animation.duolingo_muscle.idle","animation.duolingo_muscle.punch","animation.duolingo_muscle.walk"]}
+#soundDefinition
+projects/Duolingo-Bird/RP/sounds/sound_definitions.json|1770028215|{"identifier":["os:gunfire"]}
+#clientLang
+projects/Duolingo-Bird/RP/texts/en_US.lang|1770028215|{"actionText":[]}
+#itemTexture
+projects/Duolingo-Bird/RP/textures/item_texture.json|1770028215|{"texture":[]}
+#geometry
+projects/Duolingo-Bird/RP/models/entity/duolingo_owl.geo.json|1770028215|{"identifier":["geometry.duolingo_owl"],"bone":["main","head","beak","ears","wings","leftWing","gun","root_item","handle","frame","barrel","hammer","slide","rightWing","feet","leftFoot","rightFoot"]}
+projects/Duolingo-Bird/RP/models/entity/white_dot.json|1770028215|{"identifier":["geometry.white_dot"],"bone":["bone"]}
+projects/Duolingo-Bird/RP/models/entity/duolingo_muscle.geo.json|1770028215|{"identifier":["geometry.duolingo_muscle"],"bone":["Model","RightLeg","rightleg2","LeftLeg","leftleg2","LeftArm","leftarm2","RightArm","rightarm2","rightitem","Body","right_peck","left_peck","main","head","beak","ears"]}
+#clientEntity
+projects/Duolingo-Bird/RP/entity/white_dot.json|1770028215|{"identifier":["os:white_dot"],"textureReference":["default"],"materialReference":["default"],"geometryReference":["default"],"materialIdentifier":["entity_alphatest"],"geometryIdentifier":["geometry.white_dot"],"renderControllerIdentifier":["controller.render.white_dot"],"texturePath":["projects/Duolingo-Bird/RP/textures/entity/white_dot.png"]}
+projects/Duolingo-Bird/RP/entity/duolingo_owl.json|1770028215|{"identifier":["os:duolingo_owl"],"animationReference":["idle","walk","attack","controller"],"textureReference":["default"],"materialReference":["default"],"geometryReference":["default"],"animationIdentifier":["animation.duolingo.idle","animation.duolingo.run","animation.duolingo.gun","controller.animation.duolingo"],"materialIdentifier":["entity_alphatest"],"geometryIdentifier":["geometry.duolingo_owl"],"renderControllerIdentifier":["controller.render.duolingo_owl"],"texturePath":["projects/Duolingo-Bird/RP/textures/entity/duolingo.png"]}
+projects/Duolingo-Bird/RP/entity/duolingo_muscle.json|1770028215|{"identifier":["os:duolingo_muscle"],"animationReference":["idle","walk","attack","controller"],"textureReference":["default"],"materialReference":["default"],"geometryReference":["default"],"animationIdentifier":["animation.duolingo_muscle.idle","animation.duolingo_muscle.walk","animation.duolingo_muscle.punch","controller.animation.duolingo_muscle"],"materialIdentifier":["entity_alphatest"],"geometryIdentifier":["geometry.duolingo_muscle"],"renderControllerIdentifier":["controller.render.duolingo_muscle"],"texturePath":["projects/Duolingo-Bird/RP/textures/entity/duolingo_muscle.png"]}
